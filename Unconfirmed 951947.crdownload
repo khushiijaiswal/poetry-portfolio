@@ -1,0 +1,51 @@
+/* EDIT HERE: poems. Blank line = new stanza. Start a line with two spaces to indent it. */
+var POEMS=[
+{id:"pedh-bolte-the",title:"Mujhe Lagta Hai Ki Pedh Bolte The",text:"Aaj yun hi baithe-baithe khayal aaya,\nPedon ka mujhe lagta hai,\nKe pedh bolte the,\nHanste the woh khilkhilakar.\nApni tehniyon se ek-dusre ko chheda karte the,\nApne phal ek-dusre mein baanta karte the.\nBuddhe bargad ke ped se rehte the dare-dare,\nLekin ab darte hain insaano se.\nBarkha aati toh jhoolte, hanste aur gaate the,\nSabko apni chhaon mein lekar bachate the.\n\nLekin phir tum aaye,\nKaati tumne uski ek-ek tehni,\nUske chhote bachchon ko, doston ko bhi maari,\nBedardi se kulhaadi chalaayi.\nKaata aur phir kaata,\nJab tak woh gira nahi.\nWoh toh gira nahi, giraya gaya tha.\nTumne jadon se nochha,\nAur kheencha uska ek-ek baal.\nAb usne shingaar karna bhi chhod diya hai.\n\nManushya toh shuruaat se hi swarthi hai,\nKehta hai, “Kagaz ki copy banaunga,”\nAur yahi hai nayi kranti.\nPar ab aur nahi rehna\nIn manushyon ke beech,\nUse pasand hai ab ekaant, shaanti.\nAb ped aksar akele mein rota hai,\nAb pedh manushyon ke beech mein khud\nKa astitva kho deta hai.\nAb pedh khud ko apno se bhi tod leta hai,\nAur mod leta hai ab woh tumse apni nazrein.\nAur isliye ab usne tumse bolna chhod diya hai.\nAb woh kisi se nahi bolta,\nWoh khamoshi pasand karta hai.\n\nUsne sirf dena seekha hai,\nLeta toh tumse bhala leta bhi kya?\nTum toh swarthi ho,\nDe lete bhi kya?\nPhir bhi dega woh kagaz,\nDawaai, aushadhiyaan aur phal.\nLekin mujhe vishwas hai,\nTum phir bhi use kaatoge kal.\nAb usne bolna chhod diya hai,\nAb woh khamoshi pasand karta hai."},
+{id:"pyaaz",title:"Pyaaz",text:"Toh tumne usse aaj phir gariyaya,\naur maara bhi.\nKabhi apne bhaari haathon se,\nkabhi apni tez laat se.\nTumne aate hi sabka gussa uspar nikala,\nlekin usne fir bhi tumhare liye garam khaana nikaala.\n\nTumne nahi dekha ki pyaaz kaat-te waqt uski ungli kat gayi thi.\nTumne dekha toh bas itna pyaaz aaj zara bareek nahi kate the.\nUsi ungli ko tumne maroda,\nusi haath ko tumne moda,\nye jaante hue bhi ki kal subah rotiyan inhi haathon se banengi.\n\nAb woh pyaaz kaat-te waqt ansu nahi rokti.\nPyaaz ke aansu hain, ye keh kar apna gham bhi baha deti hai.\nUsko padhna nahi aata,\naur shayad apne haq ke liye ladna bhi nahi.\n\nUsne aaraam ke din bhi kaam kiya,\nbukhaar mein bhi kaam kiya,\nbadan dard mein bhi,\nab woh aaram karna bhool gayi hai,\nwoh sirf kaam karne ko hi jaanti hai."},
+{id:"ek-pal",title:"Ek Pal",text:"Ek pal sukoon ka bitaa kar toh dekho,\nKabhi apne kisi dost ko gale laga kar toh dekho.\nKabhi khud se batiya kar toh dekho,\nKabhi apna haal-e-dil suna kar toh dekho.\nTum ek pal apne saath bitaa kar toh dekho,\nKyun uljhe ho guzre lamhon mein?\nKabhi un lamhon ko bhula kar toh dekho,\nNaye savere ka intezaar karke toh dekho.\nEk pal ped ki chhaaon mein baitho,\nEk pal apne gaon jaa kar toh dekho.\nTum ek baar dil se muskura kar toh dekho,\nEk pal apna gham bhula kar toh dekho.\nYe duniya ab bhi bahut pyaari hai,\nKuch haseen lamhon ko yaad karke toh dekho.\n\nKabhi khud se poochho tum kaun ho?\nAur phir dekho tum akele nahi ho.\n\nEk pal mera haath thaam kar toh dekho,\nEk pal mere saath baith kar toh dekho,\nShayad in chand lamhon mein,\nTumhe phir se khud se mohabbat ho jaaye."},
+{id:"mera-adhikaar",title:"Mera Adhikaar",text:"Maine aasmaan chhoona chaha,\ntoh is samaaj ne badi bedardi se mujhe neeche kheench liya.\nMaine baadalon par sair karne ka khwaab dekha,\ntoh is samaaj ne dhakka dekar mujhe zameen par gira diya.\nMaine udna chaha,\ntoh is samaaj ne kata mera ek ek pankh.\n\nAur jab maine nadiyon ke saath behna chaha,\ntoh unhone meri asthiyan hi baha di nadiyon ke sang.\nJab-jab hansna chaha,\ntab-tab is samaaj ne mujhse meri hansi chheen li.\nAur jab kabhi rona chaha,\ntoh unhone kaha,\n“Tumhara kaajal fail raha hai,\ntum achhi nahi lag rahi ho.\nMat roya karo.”\n\nAb toh hansne aur rone par bhi mera adhikaar nahi raha.\nAdhikaar?\nArey, ye shabd toh maine kab ka kho diya.\nMujhe nahi pata, aakhir chahta kya hai ye samaaj mujhse.\nMera sab kuch chheen kar,\nna jaane ise kaisi khushi milti hogi.\n\nAaj likh sakti hoon, toh likh diya...\nNa jaane kal,\nlikhne par bhi rok laga di jaaye."},
+{id:"pal-bhar-ki-shaanti",title:"Pal Bhar Ki Shaanti",text:"Aisa sa mehsoos hone laga hai aajkal ki,\nMujhe nahi gyaat, yeh shaanti thi kaun.\nHar din, har pal bechain sa rehta hai,\nSehmi, thehri, sochte hue,\nKuch is tarah hi apna din nikaal leti hoon.\nShaanti mein bhi ashaanti dhoondh leti hoon,\nPal bhar ki shaanti, pal bhar mein hi chali jaati hai.\nUsse kaise main rokun?\nWoh din dhalta rehta hai,\nAur phir kho jaati hoon,\nMaano shaanti, shaanti mein hi.\nAur uss samay mujhe ehsaas hota hai,\nKi mujhe ab ek pal ki bhi shaanti nahi."},
+{id:"tum-hi-tum",title:"Tum Hi Tum",text:"Maine jis bhi taraf dekha,\nsirf tum hi tum dikhe.\nJahaan meri aankhein band thi,\nwahaan bhi sirf tum hi dikhe.\n\nMeri parchhaai mein bhi\nmujhe tumhaari hi roshni dikhti hai,\nmeri aadhi-adhoori baaton mein bhi\nzikr tumhaara poora hota hai.\n\nMeri diary ke pannon par\nmaine tumhein hi likha hai.\nMujhe yakeen hai,\nsaagar ke us paar,\naur is shehar ke har kone mein,\nmujhe tumhaare hone ka ehsaas hota hai.\n\nYe dil ab kuch kam niraash rehta hai,\nkyunki tum hote ho toh mera din poora hota hai.\nMere thake haare din ki neend ho tum\njo bas bistar par girte hi aa jaati hai,\naur us neend mein bhi tum aate ho\naur saara bhoj halka kar jaate ho.\nMujhe ab meri likhawat mein bas tum hi tum dikhte ho."},
+{id:"intezaar",title:"Intezaar",text:"Maine ab intezaar karna seekh liya hai\nghanton, dino, hafton aur mahino tak.\nIntezaar karte hue maine jaana hai\nki din aur raat dono hi lambe hote hain.\nDin chhota aur raat chhoti tabhi hoti hai,\njab tumhe kisi ka intezaar na ho.\n\nSooraj ne chaand ka intezaar kiya,\nchaand ne taaron ka,\nkisaan ne barkha ka,\nbarkha ne baadal ka,\nbache ne apne pasandida tohfe ka,\nmaa ne apne bachche ka,\nbaap ne tankhwaah ka,\naur boodhon ne apni mrityu ka.\nSabko kisi na kisi ka intezaar hai.\n\nAur mujhe?\nMujhe...\nIs kavita ke tum tak pahunchne ka."}
+];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function rt(t){return Math.max(1,Math.round(t.split(/\s+/).length/180))}
+$("list").innerHTML=POEMS.map(function(p){
+  return '<button class="row" type="button" data-id="'+p.id+'"><h2>'+esc(p.title)+'</h2><span class="arr" aria-hidden="true">→</span><p>'+esc(p.text.split("\n")[0])+'…</p><span class="rt">'+rt(p.text)+' min read</span></button>'}).join("");
+function body(t){return t.split("\n\n").map(function(st){return "<p>"+st.split("\n").map(function(l){
+  return l.indexOf("  ")===0?'<span class="i">'+esc(l.trim())+"</span>":"<span>"+esc(l)+"</span>"}).join("")+"</p>"}).join("")}
+function openP(i){
+  var p=POEMS[i],pr=POEMS[i-1],nx=POEMS[i+1],r=$("reader");
+  r.innerHTML='<div class="rin"><div class="rtop"><button class="back" type="button" id="x">← All poems</button><button class="back" type="button" id="cp">Copy link</button></div><h2>'+esc(p.title)+'</h2><p class="by">Khushi Jaiswal</p><div class="poem">'+body(p.text)+'</div><div class="nav">'
+   +(pr?'<button type="button" data-go="'+pr.id+'">← '+esc(pr.title)+'</button>':'<span></span>')+(nx?'<button type="button" data-go="'+nx.id+'">'+esc(nx.title)+' →</button>':'<span></span>')+'</div></div>';
+  r.hidden=false;r.scrollTop=0;document.body.style.overflow="hidden";$("x").focus();prog();
+  $("x").onclick=function(){location.hash="poems"};
+  $("cp").onclick=function(){try{navigator.clipboard.writeText(location.href)}catch(e){}$("cp").textContent="Link copied";setTimeout(function(){$("cp").textContent="Copy link"},1400)};
+  document.title=p.title+" | Khushi Jaiswal";
+}
+function prog(){var r=$("reader"),m=r.scrollHeight-r.clientHeight;$("bar").style.width=r.hidden?"0":(m>0?r.scrollTop/m*100:0)+"%"}
+$("reader").addEventListener("scroll",prog);
+function route(){
+  var h=location.hash.slice(1),i=POEMS.findIndex(function(p){return p.id===h});
+  if(i>=0)openP(i);else{$("reader").hidden=true;document.body.style.overflow="";document.title="Khushi Jaiswal | Poems";prog()}
+}
+$("list").addEventListener("click",function(e){var c=e.target.closest(".row");if(c)location.hash=c.dataset.id});
+$("reader").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g)location.hash=g.dataset.go});
+document.addEventListener("keydown",function(e){if($("reader").hidden)return;if(e.key==="Escape")location.hash="poems";var i=POEMS.findIndex(function(p){return p.id===location.hash.slice(1)});if(e.key==="ArrowRight"&&POEMS[i+1])location.hash=POEMS[i+1].id;if(e.key==="ArrowLeft"&&POEMS[i-1])location.hash=POEMS[i-1].id});
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.addEventListener("pointermove",function(e){
+  var g=$("glow").style;g.setProperty("--x",e.clientX+"px");g.setProperty("--y",e.clientY+"px")});
+var root=document.documentElement;
+function dark(){var t=root.getAttribute("data-theme");return t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches}
+function lab(){$("mode").textContent=dark()?"Light mode":"Dark mode"}
+$("mode").onclick=function(){root.setAttribute("data-theme",dark()?"light":"dark");lab()};
+$("count").textContent=POEMS.length+" poems";
+$("rand").onclick=function(){location.hash=POEMS[Math.floor(Math.random()*POEMS.length)].id};
+var LINES=["Ek pal sukoon ka bitaa kar toh dekho,","Shaanti mein bhi ashaanti dhoondh leti hoon,","Meri diary ke pannon par maine tumhein hi likha hai.","Sabko kisi na kisi ka intezaar hai.","Ab toh hansne aur rone par bhi mera adhikaar nahi raha.","Ab woh kisi se nahi bolta, woh khamoshi pasand karta hai."];
+(function(){var el=$("type"),li=0,ci=0,del=false;
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=LINES[0];return}
+ function tick(){var s=LINES[li];
+  if(!del){ci++;el.textContent=s.slice(0,ci);if(ci===s.length){del=true;return setTimeout(tick,2200)}setTimeout(tick,45)}
+  else{ci-=2;if(ci<=0){ci=0;del=false;li=(li+1)%LINES.length;el.textContent="";return setTimeout(tick,400)}el.textContent=s.slice(0,ci);setTimeout(tick,20)}}
+ tick()})();
+lab();window.addEventListener("hashchange",route);route();
